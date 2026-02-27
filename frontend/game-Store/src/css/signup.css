@@ -1,0 +1,202 @@
+:root{
+  --bg-light: #0b1020;
+  --white: #ffffff;
+  --border: rgba(255,255,255,0.06);
+  --text-dark: #0f1724;
+  --text-light: #9ca3af;
+  --primary-color: #2563eb; /* blue-600 */
+}
+
+/* layout normalization for component */
+.auth-section, .auth-section * {
+  box-sizing: border-box;
+}
+
+/* Container section */
+.auth-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(34,197,94,0.4),
+      rgba(15,23,42,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem;
+}
+
+/* Card */
+.auth-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.5rem;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Section title */
+.auth-card .section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Form wrapper */
+.auth-card .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Inputs */
+.auth-card .contact-form input,
+.auth-card .contact-form textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--text-dark);
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.auth-card .contact-form input::placeholder,
+.auth-card .contact-form textarea::placeholder {
+  color: var(--text-light);
+}
+
+.auth-card .contact-form input:focus,
+.auth-card .contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+}
+
+/* Row inputs */
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+.form-row input {
+  flex: 1 1 0;
+}
+
+/* Button */
+.auth-card .contact-form .btn-primary {
+  width: 100%;
+  background-color: #10b981; /* green */
+  color: #fff;
+  font-weight: 700;
+  padding: 0.9rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.12s ease;
+}
+
+.auth-card .contact-form .btn-primary:hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+}
+
+/* Helper text */
+.muted {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-top: -0.5rem;
+  margin-bottom: 0.75rem;
+  text-align: left;
+}
+
+.auth-helper {
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-light);
+  margin-top: 0.75rem;
+}
+
+/* Accessibility: focus-visible */
+.auth-card .contact-form input:focus-visible,
+.auth-card .contact-form textarea:focus-visible,
+.auth-card .contact-form .btn-primary:focus-visible {
+  outline: 3px solid rgba(37,99,235,0.15);
+  outline-offset: 2px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  /* tighter page padding so card feels full-bleed on small screens */
+  .auth-section {
+    padding: 1rem;
+  }
+
+  /* card becomes nearly full-width, lighter shadow, slightly smaller radius */
+  .auth-card {
+    padding: 1.25rem;
+    margin: 0 0.5rem;
+    max-width: 520px;
+    width: calc(100% - 1rem);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.14);
+    gap: 1rem;
+  }
+
+  /* scale down title and keep it prominent */
+  .auth-card .section-title {
+    font-size: 1.4rem;
+    line-height: 1.15;
+  }
+
+  /* stack inputs with comfortable spacing */
+  .form-row {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .auth-card .contact-form input,
+  .auth-card .contact-form textarea {
+    padding: 0.8rem 0.9rem;
+    font-size: 0.95rem;
+  }
+
+  /* full-width action button with slightly larger tap target */
+  .auth-card .contact-form .btn-primary {
+    padding: 0.95rem;
+    font-size: 1rem;
+    border-radius: 10px;
+    width: 100%;
+  }
+
+  /* helper / muted text adjustments */
+  .muted {
+    margin-top: 0;
+    margin-bottom: 0.6rem;
+    font-size: 0.88rem;
+  }
+
+  .auth-helper {
+    font-size: 0.9rem;
+  }
+
+  /* ensure focus outlines visible on small devices */
+  .auth-card .contact-form input:focus-visible,
+  .auth-card .contact-form textarea:focus-visible,
+  .auth-card .contact-form .btn-primary:focus-visible {
+    outline: 3px solid rgba(37,99,235,0.14);
+    outline-offset: 2px;
+  }
+}

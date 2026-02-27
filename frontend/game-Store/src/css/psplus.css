@@ -1,0 +1,64 @@
+main{background-color:#020617}
+.psplus-hero{padding:60px 0;background:linear-gradient(90deg,#0b2447,#002b5b);color:#fff;text-align:center}
+.psplus-title{font-size:2.2rem;margin:0 0 10px}
+.psplus-sub{margin:0 0 20px;color:rgba(255,255,255,0.9)}
+.psplus-cta .btn{margin:0 8px}
+.psplus-benefits{padding:60px 0;background:transparent;color:#fff}
+.psplus-benefits-title{font-size:2rem;font-weight:800;text-align:center;margin-bottom:50px;text-transform:uppercase;letter-spacing:2px}
+.psplus-benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.psplus-benefit-card{background:rgba(255,255,255,0.08);border:1px solid rgba(109,213,255,0.3);border-radius:12px;padding:30px 20px;text-align:center;transition:all 0.3s ease;cursor:pointer}
+.psplus-benefit-card:hover{background:rgba(255,255,255,0.12);border-color:rgba(109,213,255,0.6);transform:translateY(-5px);box-shadow:0 8px 20px rgba(109,213,255,0.1)}
+.benefit-icon{font-size:3rem;margin-bottom:15px}
+.psplus-benefit-card h3{font-size:1.3rem;margin-bottom:10px;color:#fff}
+.psplus-benefit-card p{color:rgba(255,255,255,0.8);font-size:0.95rem;line-height:1.5}
+.psplus-games{padding:40px 0;background:transparent;color:#fff}
+.psplus-grid{display:flex;gap:16px;color:#fff}
+.psplus-card{flex:1;padding:20px;border:1px solid rgba(230,233,239,0.3);border-radius:8px;text-align:center;background:rgba(255,255,255,0.05)}
+
+.psplus-banner{display:block;margin:0 auto 18px;max-width:360px;height:auto}
+.psplus-tiers{padding:60px 0;background:transparent}
+.psplus-tiers-title{font-size:2rem;font-weight:800;text-align:center;color:#fff;margin-bottom:10px;text-transform:uppercase;letter-spacing:2px}
+.psplus-tiers-subtitle{text-align:center;color:rgba(255,255,255,0.7);font-size:1.1rem;margin-bottom:50px}
+.psplus-tier-grid{display:flex;gap:24px;align-items:stretch;justify-content:center;flex-wrap:wrap}
+.psplus-tier-card{flex:1;min-width:280px;max-width:350px;border:2px solid rgba(230,233,239,0.2);padding:40px 25px;border-radius:15px;text-align:center;background:rgba(255,255,255,0.08);color:#fff;position:relative;transition:all 0.3s ease;display:flex;flex-direction:column}
+.psplus-tier-card:hover{border-color:rgba(109,213,255,0.6);background:rgba(255,255,255,0.12);transform:translateY(-8px);box-shadow:0 15px 40px rgba(109,213,255,0.15)}
+.tier-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:6px 18px;border-radius:20px;font-size:0.75rem;font-weight:800;letter-spacing:1px}
+.tier-basic{background:linear-gradient(135deg,#00d4ff,#0099cc);color:#fff;border:2px solid #00d4ff;box-shadow:0 0 15px rgba(0,212,255,0.6);font-size:0.8rem;animation:basicGlow 2s ease-in-out infinite}
+.tier-popular{background:linear-gradient(135deg,#6dd5ff,#00a8e8);color:#020617;border:1px solid #6dd5ff}
+.tier-premium{background:linear-gradient(135deg,#ffd700,#ffed4e);color:#020617;border:2px solid #ffd700;box-shadow:0 0 20px rgba(255,215,0,0.5);font-size:0.8rem;animation:premiumGlow 2s ease-in-out infinite}
+.psplus-tier-card h3{font-size:1.5rem;margin-bottom:12px;margin-top:15px}
+.psplus-price{font-size:1.4rem;font-weight:700;color:#6dd5ff;margin-bottom:20px}
+.tier-features{list-style:none;margin:20px 0 30px;text-align:left;flex-grow:1}
+.tier-features li{padding:10px 0;color:rgba(255,255,255,0.85);border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.95rem}
+.tier-features li:last-child{border-bottom:none}
+.psplus-tier-popular{border-color:rgba(109,213,255,0.5);background:rgba(109,213,255,0.12);transform:scale(1.05)}
+.psplus-tier-popular:hover{transform:scale(1.07) translateY(-8px)}
+
+@keyframes premiumGlow{0%{box-shadow:0 0 20px rgba(255,215,0,0.5)}50%{box-shadow:0 0 30px rgba(255,215,0,0.8)}100%{box-shadow:0 0 20px rgba(255,215,0,0.5)}}
+
+@keyframes basicGlow{0%{box-shadow:0 0 15px rgba(0,212,255,0.6)}50%{box-shadow:0 0 25px rgba(0,212,255,0.9)}100%{box-shadow:0 0 15px rgba(0,212,255,0.6)}}
+
+@media (max-width:768px){
+main{background-color:#020617}
+.psplus-hero{padding:40px 20px}
+.psplus-title{font-size:1.6rem}
+.psplus-sub{font-size:0.95rem}
+.psplus-cta .btn{margin:8px 4px;font-size:0.9rem}
+.psplus-benefits{padding:30px 20px}
+.psplus-benefits-title{font-size:1.5rem;margin-bottom:30px}
+.psplus-benefits-grid{grid-template-columns:1fr;gap:16px}
+.psplus-benefit-card{padding:20px 15px}
+.benefit-icon{font-size:2.5rem;margin-bottom:10px}
+.psplus-benefit-card h3{font-size:1.1rem}
+.psplus-benefit-card p{font-size:0.9rem}
+.psplus-games{padding:30px 20px}
+.psplus-grid{gap:12px;flex-direction:column}
+.psplus-card{padding:15px}
+.psplus-tiers{padding:30px 20px}
+.psplus-tiers-title{font-size:1.5rem;margin-bottom:8px}
+.psplus-tiers-subtitle{font-size:0.95rem;margin-bottom:30px}
+.psplus-tier-grid{gap:16px;flex-direction:column}
+.psplus-tier-card{min-width:unset;max-width:unset;padding:30px 20px}
+.psplus-tier-popular{transform:scale(1)}
+.psplus-tier-popular:hover{transform:translateY(-8px)}
+}

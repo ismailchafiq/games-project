@@ -1,0 +1,144 @@
+/* Auth Pages (Login / Signup) */
+.auth-section {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: 
+    linear-gradient(
+      135deg,
+      rgba(34,197,94,0.4),
+      rgba(15,23,42,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem 1rem;
+  color: var(--white);
+}
+
+.auth-card {
+  width: 110%;
+  max-width: 520px; /* أكبر من قبل */
+  background: rgba(255,255,255,0.95);
+  border-radius: 14px;
+  padding: 3rem; /* زيادة padding */
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 40px rgba(16,24,40,0.1); /* زيادة الظل */
+  color: var(--text-dark);
+}
+
+.auth-card h2 {
+  text-align: center;
+  font-size: 2rem; /* أكبر العنوان */
+  margin-bottom: 2rem;
+  color: var(--text-dark);
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 1.1rem 1.2rem; /* أكبر padding */
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 1.1rem; /* أكبر النص */
+  margin-bottom: 1rem;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 6px 20px rgba(34,197,94,0.2);
+}
+
+/* Button */
+.auth-card .btn-primary {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 1rem; /* أكبر زر */
+  font-size: 1.15rem; /* أكبر نص */
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.3s;
+}
+
+.auth-card .btn-primary:hover {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+}
+
+/* Remember + Forgot */
+.form-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-meta a {
+  color: #22c55e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.form-meta a:hover {
+  text-decoration: underline;
+}
+
+/* Helper text */
+.auth-helper {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  color: var(--text-light);
+}
+
+.auth-helper a {
+  color: #22c55e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-helper a:hover {
+  text-decoration: underline;
+}
+
+/* Success message */
+.auth-success {
+  text-align: center;
+  color: var(--success);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 2rem;
+  }
+
+  .auth-card h2 {
+    font-size: 1.75rem;
+  }
+
+  .auth-card input {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+
+  .auth-card .btn-primary {
+    padding: 0.95rem;
+    font-size: 1rem;
+  }
+}
